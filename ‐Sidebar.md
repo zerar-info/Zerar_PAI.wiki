@@ -1,0 +1,7 @@
+* [Home](Home)
+* [Installation](Installation)
+* [Commands](Commands)
+* [Permissions](Permissions)
+* [Configuration](Configuration)
+* [FAQ](FAQ)
+* [Issues / Support](Issues)
