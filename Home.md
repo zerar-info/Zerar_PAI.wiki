@@ -1,6 +1,6 @@
 (RU) Zerar_PAI — Документация
 
-Zerar_PAI — это плагин для Minecraft серверов (Paper / Spigot),
+Zerar_PAI — это плагин для Minecraft серверов (Paper)
 который использует AI для модерации, анализа поведения игроков и помощи администраторам.
 
 🔹 Основные возможности
@@ -29,7 +29,7 @@ FAQ
 
 (EN) Zerar_PAI — Documentation
 
-Zerar_PAI is a plugin for Minecraft servers (Paper / Spigot)
+Zerar_PAI is a plugin for Minecraft servers (Paper)
 that uses AI to help with moderation, player behavior analysis, and administration.
 
 🔹 Main features
